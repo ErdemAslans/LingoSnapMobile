@@ -31,7 +31,21 @@ yarn-error.*
 *.pem
 
 # local env files
+.env
+.env.*
 .env*.local
+*.env
+
+# Secrets and credentials
+*.pem
+*.key
+*.p12
+*.jks
+secrets.json
+credentials.json
+
+# EAS
+.eas/
 
 # typescript
 *.tsbuildinfo
